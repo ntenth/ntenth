@@ -54,7 +54,7 @@
     </details>
     <details>
       <summary><b><i> kins </i></b></summary>
-      jack frost (rotg) , remus lupin (HP) , deadpool / wade , simon (iron lung) , spider-man / peter parker (tom holland) , warfstache (markcu) , patrick jane (the mentalist) , 10th doctor (doctor who) , barry allen , flamefrags (uu) , parrotx2 (uu) 
+      jack frost (rotg) , severus snape (do not ask) (HP) , draco malfoy (HP)*i dont know either , remus lupin (HP) , deadpool / wade , simon (iron lung) , spider-man / peter parker (tom holland) , warfstache (markcu) , patrick jane (the mentalist) , 10th doctor (doctor who) , barry allen , flamefrags (uu) , parrotx2 (uu) 
       <br>
       <sub><p> will be adjusted according to shifted kin</p></sub>
         <sub><p>and preference every once in a while ^_^ </p></sub>
