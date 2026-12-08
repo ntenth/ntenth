@@ -23,7 +23,7 @@
     <br>
     <br>
     <i> 🐾 tenth</i> + <b>claims in regis</b>
-    <br><sub><i><b>prefered if you call me by what skin you saw me in!</b> that's usually the kin im going by.</i></sub>
+    <br><sub><i><b>preferred if you call me by what skin you saw me in!</b> that's usually the kin im going by.</i></sub>
     <br><sub>github nickname changes accordingly! mainly jack frost as of the moment. </sub>
     <br>
     <br>
@@ -54,7 +54,7 @@
     </details>
     <details>
       <summary><b><i> kins </i></b></summary>
-      jack frost (rotg) , severus snape (do not ask) (HP) , draco malfoy (HP)*i dont know either , remus lupin (HP) , deadpool / wade , simon (iron lung) , spider-man / peter parker (tom holland) , warfstache (markcu) , patrick jane (the mentalist) , 10th doctor (doctor who) , barry allen , flamefrags (uu) , parrotx2 (uu) 
+      jack frost (rotg) , zuko (atla) , severus snape (do not ask) (HP) , draco malfoy (HP)*i dont know either , remus lupin (HP) , deadpool / wade , simon (iron lung) , spider-man / peter parker (tom holland) , warfstache (markcu) , patrick jane (the mentalist) , 10th doctor (doctor who) , barry allen , flamefrags (uu) , parrotx2 (uu) 
       <br>
       <sub><p> will be adjusted according to shifted kin</p></sub>
         <sub><p>and preference every once in a while ^_^ </p></sub>
